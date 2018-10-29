@@ -5,7 +5,11 @@
 
    **Usuario UOC**: jfernandezlosada
 
+***
+
 ## Carpetas y ficheros
+
+***
 
 ### /src
 * bolsamadrid.py  Fichero con el codigo fuente en python
